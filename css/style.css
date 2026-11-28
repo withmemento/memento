@@ -438,3 +438,7 @@ body.lb-open { overflow: hidden; }
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* music toggle */
+.sound{position:fixed;left:clamp(14px,2.4vw,28px);bottom:clamp(14px,2.4vw,28px);z-index:60;font:inherit;font-size:12px;letter-spacing:.08em;text-transform:lowercase;padding:.55em 1.1em;border:1px solid currentColor;border-radius:999px;background:var(--paper,#f6f1ea);color:inherit;cursor:pointer;opacity:.85;transition:opacity .2s}
+.sound:hover{opacity:1}

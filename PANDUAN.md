@@ -36,3 +36,6 @@ Klik **Save** → otomatis tersimpan ke GitHub → Cloudflare memperbarui websit
 ## Hal yang butuh edit kode (jarang)
 - Menambah **look baru** / **backdrop baru** dengan ID baru: tambahkan juga ID-nya di daftar pilihan `.pages.yml` (bagian gallery → look/background) supaya muncul di dropdown admin.
 - Font Anaktoria: taruh `Anaktoria.woff2` di folder `fonts/`, otomatis aktif.
+
+## musik latar
+taruh file lagu di `audio/first-love-never-die.mp3` (pastikan kamu punya hak pakai / lisensinya). musik mulai otomatis saat pengunjung pertama kali tap/scroll/tekan tombol (browser memblokir suara sebelum ada interaksi). ada tombol "sound on / off" di pojok kiri bawah. kalau file tidak ada, tombolnya tidak muncul.

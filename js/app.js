@@ -404,10 +404,35 @@
     };
   }
 
+
+  /* ---------- background music ----------
+     put the track at audio/first-love-never-die.mp3 (see PANDUAN.md).
+     browsers block sound before any interaction, so it starts on the first tap/scroll/key. */
+  function initMusic() {
+    const a = new Audio("audio/first-love-never-die.mp3");
+    a.loop = true; a.preload = "auto"; a.volume = 0.6;
+    let wanted = true, btn = null;
+    const sync = () => { if (btn) { btn.textContent = a.paused ? "sound off" : "sound on"; btn.setAttribute("aria-pressed", String(!a.paused)); } };
+    const kick = () => { if (!wanted) return; a.play().then(() => { off(); sync(); }).catch(() => {}); };
+    const evs = ["pointerdown", "keydown", "touchstart", "wheel", "scroll"];
+    const off = () => evs.forEach((e) => window.removeEventListener(e, kick));
+    a.addEventListener("canplay", () => {
+      if (btn) return;
+      btn = document.createElement("button");
+      btn.className = "sound"; btn.type = "button";
+      btn.addEventListener("click", (e) => { e.stopPropagation(); if (a.paused) { wanted = true; a.play().catch(() => {}); } else { wanted = false; a.pause(); } sync(); });
+      document.body.appendChild(btn); sync();
+      kick(); evs.forEach((e) => window.addEventListener(e, kick, { passive: true }));
+    }, { once: true });
+    a.addEventListener("play", sync); a.addEventListener("pause", sync);
+    a.load();
+  }
+
   async function boot() {
     try { await loadContent(); }
     catch (e) { console.error("Content failed to load", e); veilDone.then(() => document.body.classList.remove("is-loading")); return; }
     hydrateStatic();
+    initMusic();
     bindContact();
     initHeader();
     initLightbox();
