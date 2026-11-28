@@ -33,5 +33,15 @@
     "image": "images/gallery/strip-grid-bw.webp",
     "name": "the black and white grid",
     "show": true
+  },
+  {
+    "image": "images/gallery/strip-mtv-solo.webp",
+    "name": "the mtv frame",
+    "show": true
+  },
+  {
+    "image": "images/gallery/strip-mtv-duo.webp",
+    "name": "the mtv duo frame",
+    "show": true
   }
 ]

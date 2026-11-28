@@ -241,5 +241,23 @@
     "show": true,
     "w": 1600,
     "h": 1066
+  },
+  {
+    "image": "images/gallery/mtv-duo-raw.webp",
+    "look": "original",
+    "background": "mtv",
+    "format": "single",
+    "show": true,
+    "w": 1600,
+    "h": 1066
+  },
+  {
+    "image": "images/gallery/mtv-solo-raw.webp",
+    "look": "original",
+    "background": "mtv",
+    "format": "single",
+    "show": true,
+    "w": 1200,
+    "h": 1600
   }
 ]

@@ -21,6 +21,13 @@
     "show": true
   },
   {
+    "id": "mtv",
+    "label": "mtv",
+    "preview": "images/gallery/mtv-duo-raw.webp",
+    "thumb": "images/gallery/mtv-solo-raw.webp",
+    "show": true
+  },
+  {
     "id": "custom",
     "label": "custom for events",
     "preview": "images/gallery/event-group.webp",
