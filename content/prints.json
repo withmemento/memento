@@ -43,5 +43,20 @@
     "image": "images/gallery/strip-mtv-duo.webp",
     "name": "the mtv duo frame",
     "show": true
+  },
+  {
+    "image": "images/gallery/strip-party-cake.webp",
+    "name": "the party frame",
+    "show": true
+  },
+  {
+    "image": "images/gallery/strip-collage-bw.webp",
+    "name": "the collage frame",
+    "show": true
+  },
+  {
+    "image": "images/gallery/strip-curtain-solo-grid.webp",
+    "name": "the sixteen-frame grid",
+    "show": true
   }
 ]
