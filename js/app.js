@@ -252,7 +252,7 @@
     const strip = g.format === "strip";
     const meta = strip ? "strip" : bgLabel(g.background) || "memento";
     const cap = strip ? "" : `<figcaption class="tile__cap"><b>${esc(meta)}</b></figcaption>`;
-    return `<figure class="tile${strip ? " tile--strip" : ""}" style="--d:${Math.min(i, 12)}" tabindex="0" role="button"
+    return `<figure class="tile${strip ? " tile--strip" : ""}${!strip && isPortrait(g) ? " tile--tall" : ""}" style="--d:${Math.min(i, 12)}" tabindex="0" role="button"
         aria-label="open photo ${i + 1}: ${esc(meta)}, ${esc(lookLabel(g.look))}" data-i="${i}">
       <span class="tile__num">no. ${pad2(i + 1)}</span>
       <div class="tile__frame"><img alt="${esc(meta)} photograph, ${esc(lookLabel(g.look))}" loading="lazy"></div>
@@ -264,8 +264,9 @@
     setChecked($("#filter-look"), G.look);
     const box = $("#gallery");
     const all = filtered();
-    const land = all.filter((g) => !isPortrait(g));
-    const port = all.filter(isPortrait);
+    const isStrip = (g) => g.format === "strip";
+    const land = all.filter((g) => !isStrip(g));   // photos keep their shuffled order; vertical ones span two rows
+    const port = all.filter(isStrip);
     const list = land.concat(port);
     G.visible = list;
     // backdrop tag (set from "find your frame")
