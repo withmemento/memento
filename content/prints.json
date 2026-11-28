@@ -1,10 +1,5 @@
 [
   {
-    "image": "images/gallery/strip-grid-colour.webp",
-    "name": "the four-frame grid",
-    "show": true
-  },
-  {
     "image": "images/gallery/strip-stars-solo.webp",
     "name": "the double strip",
     "show": true
@@ -30,18 +25,8 @@
     "show": true
   },
   {
-    "image": "images/gallery/strip-grid-bw.webp",
-    "name": "the black and white grid",
-    "show": true
-  },
-  {
     "image": "images/gallery/strip-mtv-solo.webp",
     "name": "the mtv frame",
-    "show": true
-  },
-  {
-    "image": "images/gallery/strip-mtv-duo.webp",
-    "name": "the mtv duo frame",
     "show": true
   },
   {
@@ -52,11 +37,6 @@
   {
     "image": "images/gallery/strip-collage-bw.webp",
     "name": "the collage frame",
-    "show": true
-  },
-  {
-    "image": "images/gallery/strip-curtain-solo-grid.webp",
-    "name": "the sixteen-frame grid",
     "show": true
   }
 ]
