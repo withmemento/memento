@@ -4,7 +4,7 @@
     "label": "original",
     "short": "",
     "description": "true to the light, colour exactly as the booth sees it, clean skin tones, crisp detail and the warmth of the light you stood in. nothing added, nothing taken away.",
-    "preview": "images/gallery/strip-grid-colour.webp",
+    "preview": "images/gallery/look-original.webp",
     "show": true
   },
   {
@@ -12,7 +12,7 @@
     "label": "vintage",
     "short": "old photograph, faded color",
     "description": "faded colour and a gentle cast that feels pulled from an old family album. made today, yet already nostalgic.",
-    "preview": "images/gallery/strip-grid-bw.webp",
+    "preview": "images/gallery/look-vintage.webp",
     "show": true
   },
   {
